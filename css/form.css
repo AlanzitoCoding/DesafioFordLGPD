@@ -61,6 +61,16 @@ button {
     float: right;
 }
 
+.disabled-button{
+    background-color: #f0f0f0;
+    border: 1px solid #c7c7c7;
+    color: #c7c7c7;
+}
+
+.disabled-button:hover{
+    background-color: #f0f0f0;
+}
+
 .titulo {
     margin-left: 8px;
 }

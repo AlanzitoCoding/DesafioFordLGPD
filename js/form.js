@@ -22,10 +22,12 @@ function enableSubmit(){
     
     if(checkbox.checked){
         button.disabled = false;
+        button.classList.remove('disabled-button');
         return;
     }
     
     button.disabled = true;
+    button.classList.add('disabled-button');
 }
 
 function Post(form) {
