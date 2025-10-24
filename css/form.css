@@ -33,8 +33,14 @@ main div {
 }
 
 .forms {
-    display: block;
-    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 80vh;
+}
+
+.forms img{
+    margin-bottom: 100%;
 }
 
 h2 {
@@ -43,22 +49,27 @@ h2 {
 }
 
 .forms-info{
-    /* display: flex; */
-    width: 25%;
-    text-align: justify;
+    width: 20%;
 }
 
 .forms-text{
-    font-size: 0.875rem;
+    font-size: 13px;
     color: #807d7d;
+    width: 300px;
+    margin: 8px;
+    padding: 5px;
+    text-align: justify;
 }
 
+.btnDiv{
+    width: 100%;
+    text-align: center;
+}
 
 button {
     width: 200px;
     height: 40px;
     margin-right: 8px;
-    float: right;
 }
 
 .disabled-button{
